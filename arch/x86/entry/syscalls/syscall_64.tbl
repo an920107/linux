@@ -387,6 +387,11 @@
 461	common	lsm_list_modules	sys_lsm_list_modules
 462 	common  mseal			sys_mseal
 
+463 common  get_wait_queue_stats    sys_get_wait_queue_stats
+464 common  enter_wait_queue    sys_enter_wait_queue
+465 common  clean_wait_queue    sys_clean_wait_queue
+466 common  my_get_thread_kernel_info   sys_my_get_thread_kernel_info
+
 #
 # Due to a historical design error, certain syscalls are numbered differently
 # in x32 as compared to native x86_64.  These syscalls have numbers 512-547.

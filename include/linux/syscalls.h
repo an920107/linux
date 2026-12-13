@@ -976,6 +976,12 @@ asmlinkage long sys_lsm_set_self_attr(unsigned int attr, struct lsm_ctx __user *
 				      u32 size, u32 flags);
 asmlinkage long sys_lsm_list_modules(u64 __user *ids, u32 __user *size, u32 flags);
 
+struct my_queue_stats;
+asmlinkage long sys_get_wait_queue_stats(struct my_queue_stats __user *stats);
+asmlinkage long sys_enter_wait_queue(int queue_id);
+asmlinkage long sys_clean_wait_queue(int queue_id);
+asmlinkage long sys_my_get_thread_kernel_info(void __user *user_buf);
+
 /*
  * Architecture-specific system calls
  */
